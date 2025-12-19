@@ -1,0 +1,7 @@
+```text
+pandas
+yfinance
+prophet
+smtplib
+python-dotenv
+```
